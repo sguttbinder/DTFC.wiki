@@ -5,13 +5,13 @@
 * Users can't use certain features without authenticating such as viewing or editing tasks and projects
 * Users can edit their profiles after account creation
 
-2. Hosting on Heroku
+# 2. Hosting on Heroku
 
 
-# Authentication
+# 3. Authentication
 * User authentication via username and password
 
-# Tasks
+# 4. Tasks
 * Ability to create tasks in projects with titles and descriptions
 * Ability to move tasks in between projects
 * Ability to mark tasks as completed or not
