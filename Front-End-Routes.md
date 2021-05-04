@@ -1,24 +1,17 @@
 # /login
-* GET /login - Loads Login page
-* POST/login - Submits form information
+A login page with the ability to log in or be redirected to a sign up page. 
 
 # /signup
-* GET /signup - Loads Signup page
-* POST /signup - submits Signup page
+A signup page allowing users to submit information to create a profile and a link for users to access /login if they already have one. 
 
 # /
-* GET / (Logged In) - Brings users to dashboard
-* GET / (Logged Out) - Redirects to signup page 
+A user will see a landing page if not logged in, and a dashboard of their tasks and projects if they are logged in. 
 
 # /profile
-* GET /profile - Loads profile page
-* POST /profile/edit - redirects to 'Edit Profile' page
+A user will see their profile that includes all of their signup information along with a button to edit it. 
 
 # /profile/edit
-* GET /profile/edit - Loads profile edit page
-* POST /profile/edit - Submits edits to profile
-
-
+A user will see a form where they can edit their profile
 
 # /:project_id
-* GET Loads dashboard with specific project selected
+A user will see their dashboard with a specific project loaded and the tasks associated with it. 
