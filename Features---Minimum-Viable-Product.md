@@ -9,3 +9,5 @@
 # Search (Bonus)
 * Ability to search for keywords and display tasks and their projects that include them.
 * Autocomplete SmartAdd of task properties (Bonus)
+# List summary (time, num tasks, num completed) (Bonus)
+
