@@ -4,7 +4,8 @@
 * Ability to mark tasks as completed or not
 * Ability to delete tasks
 # Projects
-Ability to add 
-Search
-Bonus: Autocomplete SmartAdd of task properties
-Bonus: Subtasks
+* Ability to add projects
+* Ability to associate tasks with projects
+# Search (Bonus)
+* Ability to search for keywords and display tasks and their projects that include them.
+* Autocomplete SmartAdd of task properties (Bonus)
