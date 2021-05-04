@@ -5,7 +5,7 @@ This web app uses the following API routes to update the page to create tasks, p
 
 # Projects
 * A logged in user may add, view, update, and delete projects.
- * POST api/projects (create new project when submitting project form)
+  * POST api/projects (create new project when submitting project form)
 * * GET api/projects/:project_id (include Task, Comment tables in fetch to save in redux)
 
 PUT api/projects/:project_id
