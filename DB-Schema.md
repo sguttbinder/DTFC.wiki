@@ -1,0 +1,1 @@
+![Database Schema](https://lucid.app/publicSegments/view/a569b906-df90-47d4-9648-b3584d94829f/image.jpeg)
