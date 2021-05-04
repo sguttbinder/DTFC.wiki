@@ -22,6 +22,7 @@
 |      | hashedPassword | VARCHAR(150) | not null         |
 
 # Tasks
+
 | Keys | Column Name | Datatype     | Details          |
 |------|-------------|--------------|------------------|
 | PK   | id          | SERIAL       | unique, not null |
@@ -32,3 +33,7 @@
 |      | completed   | BOOLEAN      | not null         |
 |      | createdAt   | TIMESTAMP    | not null         |
 |      | updatedAt   | TIMESTAMP    | non null         |
+
+* userId references Users table
+* projectId references Projects table
+
